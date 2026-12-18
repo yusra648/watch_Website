@@ -1,0 +1,110 @@
+TIMECRAFT WATCHES - SEO PRACTICAL WORKBOOK
+
+IMPORTANT:
+This is a fictional learning website. Product names, prices, business information and domain are placeholders. Do not represent them as real products or real store details. Replace all https://www.example.com URLs with your actual public HTTPS domain before launch. Do not expect localhost to be indexed.
+
+PHASE 1 - WEBSITE SETUP
+1. Extract the ZIP.
+2. Open the folder in VS Code.
+3. Install Live Server.
+4. Right-click index.html > Open with Live Server.
+5. Check every page and navigation link on desktop and mobile.
+
+PHASE 2 - KEYWORD RESEARCH
+Use Google Keyword Planner, Google Trends, Google autocomplete and relevant search results.
+Create a spreadsheet with columns:
+Keyword | Intent | Target page | Country/city | Search volume | Competition | Priority | Notes
+Starter ideas (validate them; these are not measured-volume claims):
+- watches online Pakistan
+- men's watches Pakistan
+- women's watches Pakistan
+- classic watches
+- sport watches
+- how to choose a watch
+- quartz vs automatic watch
+- watch size guide
+Map one primary topic to each page. Do not target every keyword on every page.
+Search intent examples:
+- "buy watches online Pakistan" = transactional
+- "best watch for office" = commercial investigation
+- "quartz vs automatic watch" = informational
+
+PHASE 3 - ON-PAGE SEO
+For every page:
+1. Write a unique, accurate title tag.
+2. Write a useful meta description (not a ranking guarantee).
+3. Use one clear main H1 and logical H2/H3 subheadings.
+4. Write original, useful content that answers the visitor's questions.
+5. Add descriptive internal links to related pages.
+6. Use descriptive image file names and meaningful alt text for informative images.
+7. Compress images; use modern formats such as WebP/AVIF where practical.
+8. Ensure page is mobile friendly and readable.
+9. Use a clean, descriptive URL.
+10. Keep canonical URL correct and self-referencing for indexable pages.
+
+PHASE 4 - PRODUCT SEO (FOR A REAL STORE)
+Create a separate URL for each real product. Include:
+- accurate product name and brand (only if genuine)
+- unique description and specifications
+- real price and currency
+- availability and stock status
+- original product images from multiple angles
+- image alt text describing what is visible
+- delivery, warranty and return details
+- product reviews only when genuine and properly collected
+Add Product structured data only when page content matches it. Keep price, currency, availability and product details accurate. Validate structured data with Google's Rich Results Test. Structured data makes pages eligible for rich results; it does not guarantee display or ranking.
+
+PHASE 5 - TECHNICAL SEO
+1. Buy/configure a domain and deploy to public HTTPS hosting.
+2. Replace example.com in canonical URLs, Open Graph URLs, robots.txt, sitemap.xml and JSON-LD.
+3. Confirm robots.txt does not block important pages.
+4. Submit sitemap.xml in Google Search Console.
+5. Use URL Inspection on key pages and request indexing if appropriate.
+6. Check HTTPS, mobile rendering, broken links, redirects and 404 pages.
+7. Check Core Web Vitals and performance using PageSpeed Insights.
+8. Use one preferred domain version (https and www or non-www) and redirect other versions.
+9. Keep only canonical, useful pages indexable.
+
+PHASE 6 - GOOGLE TOOLS
+Google Search Console: verify domain, submit sitemap, inspect URLs, monitor indexing, clicks, impressions, CTR and average position.
+Google Analytics 4: set up a property and install its tag; configure meaningful events such as view_item, add_to_cart, begin_checkout and purchase only if the store actually supports them.
+PageSpeed Insights: test mobile and desktop, fix high-impact issues.
+Google Merchant Center: optional for a real eligible ecommerce store with accurate product feeds and policy-compliant landing pages.
+
+PHASE 7 - CONTENT PLAN
+Publish genuinely useful content, for example:
+- How to choose a watch for everyday wear
+- Quartz vs automatic watches: key differences
+- How to measure your wrist for a watch
+- Watch water resistance explained
+- How to care for a leather watch strap
+- What to check before buying a watch online in Pakistan
+Each article should answer a real question, include first-hand expertise where possible, and link naturally to relevant collection/product pages.
+
+PHASE 8 - OFF-PAGE SEO
+Earn relevant mentions and links through useful resources, partnerships, genuine PR and real business profiles. Avoid buying spam links, automated link schemes or irrelevant directory blasts. Create a Google Business Profile only if the business is eligible and has a genuine real-world presence/service area.
+
+PHASE 9 - 30-DAY PLAN
+Days 1-3: website review, audience and keyword research.
+Days 4-7: page mapping, title/meta/H1 and content updates.
+Days 8-11: product page content, image optimization and internal links.
+Days 12-15: domain, hosting, HTTPS, sitemap, robots and Search Console.
+Days 16-20: publish useful watch guides and improve page experience.
+Days 21-25: earn relevant mentions, validate business details and improve trust.
+Days 26-30: audit indexing, fix issues and record baseline performance.
+
+WEEKLY REPORT TEMPLATE
+Date range:
+Pages published/updated:
+Indexed important URLs:
+Search queries:
+Clicks:
+Impressions:
+CTR:
+Average position:
+Organic enquiries/orders (if tracking is configured):
+Technical issues found:
+Next actions:
+
+REMEMBER:
+SEO is ongoing. Indexing and ranking are not guaranteed and can take time. Do not promise a fixed ranking or timeline. Prioritize helpful content, accurate product information and a technically accessible website.
